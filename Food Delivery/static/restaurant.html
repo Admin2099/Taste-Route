@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Taste Route</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body id="page-restaurant">
+    <header>
+        <nav class="container">
+            <a href="/" class="logo">Taste Route</a>
+            <div class="nav-links">
+                 <div class="cart-icon">🛒 <span id="cart-count">0</span></div>
+            </div>
+        </nav>
+    </header>
+    <main class="container">
+        <section class="restaurant-hero">
+            <h1 id="restaurant-name">Loading...</h1>
+            <p id="restaurant-cuisine"></p>
+        </section>
+        <div class="menu-layout">
+            <aside class="filter-sidebar">
+                <h3>Filter Menu</h3>
+                <div class="filter-group">
+                    <input type="checkbox" id="filter-vegetarian" name="filter" value="vegetarian">
+                    <label for="filter-vegetarian">Vegetarian</label>
+                </div>
+                <div class="filter-group">
+                    <input type="checkbox" id="filter-vegan" name="filter" value="vegan">
+                    <label for="filter-vegan">Vegan</label>
+                </div>
+                <div class="filter-group">
+                    <input type="checkbox" id="filter-gluten-free" name="filter" value="gluten-free">
+                    <label for="filter-gluten-free">Gluten-Free</label>
+                </div>
+            </aside>
+            <section class="menu-content">
+                <div id="menu-list" class="grid-container"></div>
+            </section>
+        </div>
+    </main>
+    <div id="cart-sidebar" class="cart-sidebar">
+        <a href="javascript:void(0)" class="close-btn">&times;</a>
+        <h3>Your Order</h3>
+        <div id="cart-items"></div>
+        <div class="cart-summary">
+            <p>Total: <span id="cart-total">$0.00</span></p>
+            <a href="/checkout.html" class="btn btn-primary">Proceed to Checkout</a>
+            <button class="btn btn-secondary" id="clear-cart-btn">Clear Cart</button>
+        </div>
+    </div>
+    <script src="/js/main.js"></script>
+</body>
+</html>

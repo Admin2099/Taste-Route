@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Taste Route</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body id="page-checkout">
+    <header>
+        <nav class="container">
+            <a href="/" class="logo">Taste Route</a>
+        </nav>
+    </header>
+    <main class="container">
+        <section class="checkout-section">
+            <h1>Checkout</h1>
+            <p>Complete your order securely.</p>
+            <div class="checkout-layout">
+                <div class="payment-form">
+                    <h3>Payment Information</h3>
+                    <form id="checkout-form">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required placeholder="John Doe">
+                        <label for="card-number">Card Number (mock)</label>
+                        <input type="text" id="card-number" name="card-number" required placeholder="1234 5678 9012 3456" value="1234567890123456">
+                        <div class="form-row">
+                            <div>
+                                <label for="expiry-date">Expiry Date</label>
+                                <input type="text" id="expiry-date" name="expiry-date" required placeholder="MM/YY" value="12/28">
+                            </div>
+                            <div>
+                                <label for="cvc">CVC</label>
+                                <input type="text" id="cvc" name="cvc" required placeholder="123" value="123">
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Pay Now</button>
+                    </form>
+                </div>
+                <div class="order-summary">
+                    <h3>Order Summary</h3>
+                    <div id="summary-items"></div>
+                    <div class="summary-total">
+                        <p><span>Subtotal</span><span id="summary-subtotal">$0.00</span></p>
+                        <p><span>Shipping</span><span id="summary-shipping">$0.00</span></p>
+                        <p><span>Taxes (8%)</span><span id="summary-taxes">$0.00</span></p>
+                        <p class="total-row"><span>Total</span><span id="summary-total">$0.00</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="/js/main.js"></script>
+</body>
+</html>
